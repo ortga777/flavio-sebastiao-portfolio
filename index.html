@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Portefólio de Flávio Sebastião — desenvolvimento de software, cloud, DevOps e inteligência artificial.">
+  <title>Flávio Sebastião — Software Developer & Cloud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2b;--panel2:#102235;--line:#1c3448;--text:#edf6f7;--muted:#9bb0bf;--mint:#65f0c1;--blue:#78b8ff;--amber:#ffc978;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#12324a 0,transparent 35%),var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.mono{font-family:var(--mono)}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:-.05em;font-size:20px}.brand span{color:var(--mint)}nav{display:flex;gap:28px;color:var(--muted);font-size:13px}nav a:hover,.text-link:hover{color:var(--mint)}.availability{font:11px var(--mono);color:var(--mint);display:flex;align-items:center;gap:9px}.dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}.eyebrow{font:12px var(--mono);color:var(--mint);letter-spacing:.12em;text-transform:uppercase}.hero h1{font-size:clamp(44px,7vw,76px);line-height:1.04;letter-spacing:-.07em;margin:20px 0}.hero h1 em{font-style:normal;color:var(--mint)}.lead{font-size:17px;color:var(--muted);max-width:620px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:7px;font-weight:700;font-size:13px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--mint);color:#06131a;border-color:var(--mint)}.btn:hover{transform:translateY(-2px);border-color:var(--mint)}.hero-card{background:linear-gradient(145deg,#10263a,#0a1725);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 25px 90px #0005;transform:rotate(1deg)}.window{display:flex;gap:6px;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:18px}.window i{width:8px;height:8px;border-radius:50%;background:#38516a}.terminal-title{margin-left:auto;color:#6f8da4;font:10px var(--mono)}.code{font:12px/2 var(--mono);color:#b4c6d2;white-space:pre-wrap}.code .green{color:var(--mint)}.code .blue{color:var(--blue)}.code .amber{color:var(--amber)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.stat{border-top:1px solid var(--line);padding-top:12px}.stat strong{display:block;font-size:20px}.stat small{color:var(--muted);font:10px var(--mono)}
+    section{padding:76px 0;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.section-head h2{font-size:32px;letter-spacing:-.05em;margin:8px 0 0}.section-note{color:var(--muted);font-size:13px;max-width:380px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:24px}.panel p{color:var(--muted);margin:0}.taglist{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{font:11px var(--mono);padding:7px 10px;border:1px solid #29465a;border-radius:5px;color:#c3d5df;background:#0a1725}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:linear-gradient(145deg,var(--panel),#091725);border:1px solid var(--line);border-radius:11px;padding:23px;display:flex;flex-direction:column;min-height:230px;transition:.2s}.project:hover{transform:translateY(-4px);border-color:#4c8e85}.project-top{display:flex;justify-content:space-between;align-items:center;color:var(--mint);font:11px var(--mono)}.project h3{font-size:20px;margin:18px 0 8px;letter-spacing:-.04em}.project p{color:var(--muted);font-size:13px;margin:0 0 20px}.project .taglist{margin-top:auto}.project-link{color:var(--mint);font:11px var(--mono);margin-top:18px}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:9px}.skill strong{display:block;margin-bottom:7px}.skill span{color:var(--muted);font-size:12px}
+    .terminal{background:#050d16;border:1px solid #244054;border-radius:12px;overflow:hidden}.terminal-bar{padding:13px 17px;background:#0b1a29;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font:11px var(--mono)}.terminal-body{padding:20px;font:12px/1.8 var(--mono);min-height:160px;color:#b6c9d5}.terminal-output{white-space:pre-wrap;margin-bottom:14px}.prompt{display:flex;gap:10px;align-items:center}.prompt label{color:var(--mint)}.prompt input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);font:inherit}.hint{color:#678398;font-size:10px;margin-top:12px}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(110deg,#102b39,#0d1b2b);border:1px solid #285449;border-radius:13px;padding:30px}.contact h2{font-size:30px;line-height:1.15;letter-spacing:-.05em;margin:8px 0}.contact p{color:var(--muted);margin:0}.footer{padding:28px 0;color:#71899a;font:11px var(--mono);display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:760px){nav{gap:14px;font-size:11px}.availability{display:none}.hero{grid-template-columns:1fr;padding:70px 0 55px;gap:35px}.hero-card{transform:none}.about-grid,.projects{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}.section-head{display:block}.section-note{margin-top:10px}.contact{display:block}.contact .btn{margin-top:20px}.footer{display:block}.footer span{display:block;margin-top:8px}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1120px)}nav{gap:10px}.hero h1{font-size:43px}.stats{gap:7px}.stat strong{font-size:17px}.skills-grid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio">FS<span>.</span></a>
+    <nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#competencias">Competências</a><a href="#contacto">Contacto</a></nav>
+    <div class="availability"><span class="dot"></span> A CONSTRUIR E A APRENDER</div>
+  </header>
+  <main>
+    <div class="wrap hero" id="inicio">
+      <div>
+        <div class="eyebrow">Desenvolvimento · Cloud · Automação</div>
+        <h1>Olá, sou<br><em>Flávio Sebastião.</em></h1>
+        <p class="lead">Desenvolvedor de software focado em construir soluções digitais, explorar cloud computing e aplicar automação e inteligência artificial a problemas reais.</p>
+        <div class="actions"><a class="btn primary" href="#projetos">Explorar projetos <span>↗</span></a><a class="btn" href="https://github.com/ortga777" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+        <div class="stats"><div class="stat"><strong>Software</strong><small>BUILD & SHIP</small></div><div class="stat"><strong>Cloud</strong><small>AWS & LINUX</small></div><div class="stat"><strong>Security</strong><small>DEVSECOPS</small></div></div>
+      </div>
+      <div class="hero-card" aria-label="Cartão de terminal com perfil técnico">
+        <div class="window"><i></i><i></i><i></i><span class="terminal-title">flavio@portfolio:~</span></div>
+        <div class="code"><span class="green">$ whoami</span>
+Flávio Sebastião
+
+<span class="green">$ focus --areas</span>
+<span class="blue">software-development</span>
+<span class="blue">cloud-computing</span>
+<span class="blue">devsecops</span>
+<span class="blue">applied-ai</span>
+
+<span class="green">$ location</span>
+<span class="amber">Luanda, Angola</span>
+
+<span class="green">$ status</span>
+Building. Learning. Improving.</div>
+      </div>
+    </div>
+
+    <section id="sobre"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">01 / Sobre mim</div><h2>Tecnologia com propósito.</h2></div><p class="section-note">Interesse em transformar desafios concretos em produtos digitais úteis, seguros e sustentáveis.</p></div>
+      <div class="about-grid">
+        <div class="panel"><p>Sou um desenvolvedor angolano que aprende construindo. Trabalho em projetos próprios que exploram desenvolvimento web, APIs, cloud, automação e segurança no ciclo de desenvolvimento. Gosto de compreender o problema, estruturar uma solução e levá-la da implementação à publicação.</p></div>
+        <div class="panel"><p class="mono" style="color:var(--mint);margin-bottom:12px">PRINCÍPIOS DE TRABALHO</p><p>Aprendizagem contínua · resolução de problemas · documentação clara · responsabilidade técnica · melhoria incremental.</p><div class="taglist"><span class="tag">Luanda, Angola</span><span class="tag">Open to collaboration</span><span class="tag">Project-driven</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="projetos"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">02 / Projetos selecionados</div><h2>Construído na prática.</h2></div><p class="section-note">Projetos pessoais e plataformas em desenvolvimento. Consulta os repositórios para ver código, documentação e evolução.</p></div>
+      <div class="projects">
+        <article class="project"><div class="project-top"><span>01 / AI + CLOUD</span><span>↗</span></div><h3>Luanda Pulse</h3><p>Conceito de plataforma de participação cidadã que explora análise assistida por IA e serviços AWS para organizar relatos sobre problemas urbanos.</p><div class="taglist"><span class="tag">AWS</span><span class="tag">Python</span><span class="tag">Strands Agents</span><span class="tag">Bedrock</span></div><a class="project-link" href="https://github.com/ortga777/luanda-pulse" target="_blank" rel="noreferrer">VER REPOSITÓRIO ↗</a></article>
+        <article class="project"><div class="project-top"><span>02 / DEVSECOPS</span><span>↗</span></div><h3>DevSecOps Triager</h3><p>Projeto de triagem de sinais de segurança em workflows e Pull Requests, integrando ferramentas de análise e serviços de desenvolvimento.</p><div class="taglist"><span class="tag">Python</span><span class="tag">GitHub API</span><span class="tag">Security</span><span class="tag">CI/CD</span></div><a class="project-link" href="https://github.com/ortga777/DevSecOps-Triager" target="_blank" rel="noreferrer">VER REPOSITÓRIO ↗</a></article>
+        <article class="project"><div class="project-top"><span>03 / AUTOMATION</span><span>↗</span></div><h3>Opsly Platform</h3><p>Plataforma orientada a fluxos de automação e apoio ao desenvolvimento, com foco em transformar tarefas técnicas em processos mais simples.</p><div class="taglist"><span class="tag">Automation</span><span class="tag">Cloud</span><span class="tag">Developer tools</span></div><a class="project-link" href="https://github.com/ortga777/opsly-platform" target="_blank" rel="noreferrer">VER REPOSITÓRIO ↗</a></article>
+        <article class="project"><div class="project-top"><span>04 / DOCUMENT TOOLS</span><span>↗</span></div><h3>PDF to Word</h3><p>Aplicação focada na conversão de documentos PDF para formatos editáveis, com atenção à experiência de utilização e ao fluxo do utilizador.</p><div class="taglist"><span class="tag">Web development</span><span class="tag">Document processing</span></div><a class="project-link" href="https://github.com/ortga777/pdf-to-word" target="_blank" rel="noreferrer">VER REPOSITÓRIO ↗</a></article>
+        <article class="project"><div class="project-top"><span>05 / DIGITAL PLATFORM</span><span>↗</span></div><h3>Angola Real Estate Platform</h3><p>Plataforma digital em desenvolvimento para organizar experiências e operações no setor imobiliário angolano.</p><div class="taglist"><span class="tag">Backend</span><span class="tag">Web platform</span><span class="tag">PostgreSQL</span></div><a class="project-link" href="https://github.com/ortga777/angola-real-estate-platform" target="_blank" rel="noreferrer">VER REPOSITÓRIO ↗</a></article>
+      </div>
+    </div></section>
+
+    <section id="competencias"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">03 / Competências</div><h2>Ferramentas que utilizo.</h2></div><p class="section-note">Tecnologias exploradas em projetos, estudos e experiências práticas.</p></div>
+      <div class="skills-grid">
+        <div class="skill"><strong>Desenvolvimento</strong><span>Python · JavaScript · APIs · Backend</span></div>
+        <div class="skill"><strong>Cloud & Infra</strong><span>AWS · Linux · Deploy · Cloud concepts</span></div>
+        <div class="skill"><strong>DevSecOps</strong><span>Git · GitHub · CI/CD · Semgrep · TruffleHog</span></div>
+        <div class="skill"><strong>Dados</strong><span>PostgreSQL · SQL · Data handling</span></div>
+      </div>
+    </div></section>
+
+    <section id="terminal"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">04 / Experiência interativa</div><h2>Pulse Terminal.</h2></div><p class="section-note">Experimenta alguns comandos para explorar este portefólio.</p></div>
+      <div class="terminal"><div class="terminal-bar"><span>INTERACTIVE SHELL</span><span>SESSION: PUBLIC</span></div><div class="terminal-body"><div class="terminal-output" id="output">Bem-vindo ao Pulse Terminal. Escreve <span style="color:var(--mint)">help</span> para ver os comandos disponíveis.</div><form class="prompt" id="terminal-form"><label for="command">visitor@flavio:~$</label><input id="command" autocomplete="off" spellcheck="false" aria-label="Comando do terminal"><button class="btn" type="submit" style="padding:5px 10px">RUN</button></form><div class="hint">COMANDOS: help · about · skills · projects · location · clear</div></div></div>
+    </div></section>
+
+    <section id="contacto"><div class="wrap"><div class="contact"><div><div class="eyebrow">Vamos conversar</div><h2>Uma boa ideia começa<br>com uma conversa.</h2><p>Explora o meu trabalho ou entra em contacto através do GitHub.</p></div><a class="btn primary" href="https://github.com/ortga777" target="_blank" rel="noreferrer">Contactar pelo GitHub ↗</a></div></div></section>
+  </main>
+  <footer class="wrap footer"><div>© <span id="year"></span> Flávio Sebastião</div><span>DESIGNED & BUILT WITH PURPOSE · ANGOLA</span></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const form=document.getElementById('terminal-form'),input=document.getElementById('command'),output=document.getElementById('output');
+    const commands={
+      help:'Comandos disponíveis:\n  about     — conhecer o desenvolvedor\n  skills    — ver áreas e tecnologias\n  projects  — listar projetos\n  location  — localização\n  clear     — limpar o terminal',
+      about:'Flávio Sebastião — desenvolvedor angolano focado em software, cloud computing, automação e DevSecOps. Aprende construindo projetos práticos.',
+      skills:'Python · JavaScript · Linux · AWS · Git/GitHub · APIs · CI/CD · PostgreSQL · DevSecOps · IA aplicada.',
+      projects:'Luanda Pulse\nDevSecOps Triager\nOpsly Platform\nPDF to Word\nAngola Real Estate Platform\n\nConsulta a secção Projetos para abrir os repositórios.',
+      location:'Luanda, Angola 🇦🇴'
+    };
+    form.addEventListener('submit',e=>{e.preventDefault();const cmd=input.value.trim().toLowerCase();if(!cmd)return;const result=cmd==='clear'?'':(commands[cmd]||'Comando não reconhecido. Escreve "help" para ver as opções.');output.textContent='$ '+cmd+(result?'\n'+result:'');input.value='';});
+  </script>
+</body>
+</html>
